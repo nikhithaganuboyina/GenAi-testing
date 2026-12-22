@@ -23,3 +23,4 @@ Strong prompt:"Explain this bug briefly in simple words, including what went wro
 
 Weak prompt:"Is this answer correct?"
 Strong prompt: "Check whether this answer is correct. If anything is wrong, tell me what needs to be changed and give me the correct answer."
+
