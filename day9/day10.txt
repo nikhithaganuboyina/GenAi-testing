@@ -1,0 +1,8 @@
+ID    Question                                              ideal answer                                                     source 
+G-01  what is the price of the lipstick?                   the minara matte liquid lipstick kit is priced at rupees 112    product catalog
+G-02  what are the features of this product                waterproff and long-lasting                                     product catalog
+G-03  what colors are available                            available shades inculde nudes and reds                         product catalog
+G-04  how many days it will take to deliver the product?   expected delivery by 30 december with free delivery             shipping catalog
+G-05  i want to cancel my order?                           Go to Account → Orders, select your order and check whether the  ordder catalog
+                                                            Cancel option is available.                   
+                                                  
