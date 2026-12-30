@@ -7,7 +7,10 @@ authors = [
     { name = "Nikhitha", email = "ganuboyinanikhitha@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "langchain>=1.7.1",
+    "langchain-community>=0.4.2",
+]
 
 [project.scripts]
 day11 = "day11:main"
